@@ -12,10 +12,14 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 ### Hardware concerns
 
-- Slider guide
-- Knob guide
-- Button guide
-- Touch screen guide
+- Electronic objects/controls
+   - Slider guide
+   - Knob guide
+   - Button guide
+- Touch screens
+   - Tablet guide (e.g. iPads)
+   - Touch table guide
+   - Oversize touch screen
 - Motion sensing guide
 - Projection mapping guide
 - AR guide
