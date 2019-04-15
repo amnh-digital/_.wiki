@@ -23,8 +23,10 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 - Choosing a framework
    - Web stack/Electron guide
        - [Electron Boilerplate](https://github.com/nbartzokas/boilerplate-electron)
+       - [Existing Electron projects](#electron-projects)
    - Unity guide
        - [Unity/Git setup](https://github.com/nbartzokas/conf/blob/master/unity/UnityGit.md)
+       - [Existing Unity projects](#unity-projects)
    - OpenFrameworks guide
    - Cinder guide
    - TouchDesigner guide
