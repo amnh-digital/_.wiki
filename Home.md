@@ -93,6 +93,7 @@ Links to code repositories and documentation of existing digital projects in the
 
 - [Hall of Planet Earth Climate Wall Apps](https://github.com/amnh-digital/hope-climate-ia) and [Documentation](https://github.com/beefoo/climate-wall-docs) - Contains source code for web/Electron apps, setup docs, and process documentation
 - [Hall of Planet Earth Ice Core App](https://github.com/amnh-digital/hope-icecore) - Contains source code for web/Electron app and setup doc
+- [Tree of Life](https://github.com/amnh-digital/tree-of-life-game) - Contains source code for web/Electron app
 - [Northwest Coast Digital Totem](https://github.com/amnh-digital/nwc-digital-totem) - Contains source code for web/Electron app and setup docs
 - [Earthquake Explorer](https://github.com/jcontour/amnh_earthquake) in the Discovery Room - Contains source code for web/Electron app and setup docs
 
