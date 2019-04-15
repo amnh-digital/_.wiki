@@ -25,8 +25,6 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
        - [Electron Boilerplate](https://github.com/nbartzokas/boilerplate-electron)
        - [Existing Electron projects](#electron-projects)
        - [Existing Web projects](#web-projects)
-   - Native app
-       - [Existing Native app projects](#native-app-projects)
    - Unity
        - [Unity/Git setup](https://github.com/nbartzokas/conf/blob/master/unity/UnityGit.md)
        - [Existing Unity projects](#unity-projects)
@@ -78,7 +76,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 Links to code repositories and documentation of existing digital projects in the museum halls.
 
-#### Native app projects
+#### Native mobile app projects
 
 - [Explorer 2.0](https://github.com/amnh-digital/amnh-explorer-shared)
    - [iOS](https://github.com/amnh-digital/amnh-explorer-ios)
