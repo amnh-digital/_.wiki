@@ -13,6 +13,7 @@ By default, you should start developing an app as a web app, unless your project
 - Benefits from accelerated improvements to browser technology driven by growing web industry needs (e.g. WebGL, Web Audio, Service Workers, etc)
 - Can (more) easily be ported to different platforms (kiosk, mobile, web, etc)
 - Leverages accessibility features of browser to help for ADA compliance
+- Analytics mostly for free
 
 ## When not to use web stack
 
