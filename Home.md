@@ -30,10 +30,16 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
    - OpenFrameworks guide
    - Cinder guide
    - TouchDesigner guide
-- CMS guide
-- Asset storage (DAM) guide
-- Data storage guide
-- Monitoring & analytics guide
+- Remote access
+- Local caching/mirroring
+   - [Service worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
+   - [Service Worker Cookbook](https://serviceworke.rs/)
+   - [The offline cookbook](The offline cookbook)
+- Content store (CMS)
+- Asset store (DAM)
+- Data store
+- Monitoring
+- Analytics
 - Version control
 
 ### Hardware concerns
