@@ -47,6 +47,10 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 ### Design concerns
 
+- Style guide
+    - Official colors
+    - Official logo
+    - Official font
 - Accessibility concerns
 
 ### Project links
