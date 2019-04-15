@@ -85,8 +85,8 @@ Links to code repositories and documentation of existing digital projects in the
 
 #### Web projects
 
-- [River Ecology Super Article](https://github.com/amnh-digital/river-ecology-sa) - Contains source code for [super article](https://www.amnh.org/learn-teach/curriculum-collections/river-ecology)
-- [Ology](https://github.com/amnh-digital/ology)
+- [River Ecology](https://github.com/amnh-digital/river-ecology-sa) - Contains source code for [super article](https://www.amnh.org/learn-teach/curriculum-collections/river-ecology)
+- [Ology](https://github.com/amnh-digital/ology) - Contains source code for [Ology website](https://www.amnh.org/explore/ology)
 
 #### Electron projects
 
