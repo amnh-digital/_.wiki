@@ -28,10 +28,13 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 ### Software concerns
 
 - Choosing an OS
-   - Provisioning a Mac for kiosk mode
-   - Provisioning a Windows for kiosk mode
+   - Mac guide
+       - [Bandaids](https://github.com/nbartzokas/bandaids)
+       - [Provisioning for kiosk mode](https://github.com/nbartzokas/mac-provisioner)
+   - Windows guide
 - Choosing a framework
    - Web stack/Electron guide
+       - [Electron Boilerplate](https://github.com/nbartzokas/boilerplate-electron)
    - OpenFrameworks guide
    - Cinder guide
    - TouchDesigner guide
