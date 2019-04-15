@@ -43,6 +43,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 - Asset storage (DAM) guide
 - Data storage guide
 - Monitoring & analytics guide
+- Version control
 
 ### Design concerns
 
