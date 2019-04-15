@@ -14,22 +14,25 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 - [Inventory of existing projects and their stacks](https://amnh.sharepoint.com/:x:/r/sites/DigitalMedia/_layouts/15/Doc.aspx?sourcedoc=%7B4f7ed30f-e411-4755-8939-d2bc86f2ca11%7D&action=default&cid=7607b5a0-32d6-4058-a865-5f58d482d1c5)
 - Choosing an OS
-   - Mac guide
+   - Mac
        - [Configuration](https://github.com/nbartzokas/conf/blob/master/os/OSX.md) or automated [Provisioner](https://github.com/nbartzokas/mac-provisioner) to prepare machine for kiosk mode
        - [Bandaids](https://github.com/nbartzokas/bandaids)
        - [Using launchd](https://github.com/nbartzokas/conf/tree/master/launchd) for launching and keeping apps alive
-   - Windows guide
+   - Windows
        - [Configuration](https://github.com/nbartzokas/conf/blob/master/os/Windows.md) to prepare machine for kiosk mode
 - Choosing a framework
-   - Web stack/Electron guide
+   - Web stack/Electron app
        - [Electron Boilerplate](https://github.com/nbartzokas/boilerplate-electron)
        - [Existing Electron projects](#electron-projects)
-   - Unity guide
+       - [Existing Web projects](#web-projects)
+   - Native app
+       - [Existing Native app projects](#native-app-projects)
+   - Unity
        - [Unity/Git setup](https://github.com/nbartzokas/conf/blob/master/unity/UnityGit.md)
        - [Existing Unity projects](#unity-projects)
-   - OpenFrameworks guide
-   - Cinder guide
-   - TouchDesigner guide
+   - OpenFrameworks
+   - Cinder
+   - TouchDesigner
 - Remote access
 - Local caching/mirroring
    - [Service worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
