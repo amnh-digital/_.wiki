@@ -20,7 +20,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
        - [Using launchd](https://github.com/nbartzokas/conf/tree/master/launchd) for launching and keeping apps alive
    - Windows
        - [Configuration](https://github.com/nbartzokas/conf/blob/master/os/Windows.md) to prepare machine for kiosk mode
-- Choosing a framework
+- [Choosing a framework](https://github.com/amnh-digital/_/wiki/Choosing-a-framework)
    - Web stack/Electron app
        - [Electron Boilerplate](https://github.com/nbartzokas/boilerplate-electron)
        - [Existing Electron projects](#electron-projects)
