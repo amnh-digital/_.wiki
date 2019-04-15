@@ -61,8 +61,13 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 Links to code repositories and documentation of existing digital projects in the museum halls.
 
+#### Electron projects
+
 - [Hall of Planet Earth Climate Wall Apps](https://github.com/amnh-digital/hope-climate-ia) and [Documentation](https://github.com/beefoo/climate-wall-docs) - Contains source code for web/Electron apps, setup docs, and process documentation
 - [Hall of Planet Earth Ice Core App](https://github.com/amnh-digital/hope-icecore) - Contains source code for web/Electron app and setup doc
+- [Northwest Coast Digital Totem](https://github.com/amnh-digital/nwc-digital-totem) - Contains source code for web/Electron app and setup docs
+
+#### Unity projects
+
 - [Hall of Universe Star Pose](https://github.com/amnh-digital/hou-starpose) - Contains source code for Unity+kinect app and setup doc
 - [Hall of Universe Sun Light Wavelengths](https://github.com/amnh-digital/hou-sun) - Contains source code for Unity+kinect app and setup doc
-- [Northwest Coast Digital Totem](https://github.com/amnh-digital/nwc-digital-totem) - Contains source code for web/Electron app and setup docs
