@@ -16,7 +16,11 @@ By default, you should start developing an app as a web app, unless your project
 
 ## When not to use web stack
 
-If your app is very graphics intensive (e.g. a lot of 3d, media, or screens), performance is an issue, or you need access to native features consider [Cinder](https://libcinder.org/), [TouchDesigner](https://www.derivative.ca/), or [OpenFrameworks](https://openframeworks.cc/)
+Consider using [Cinder](https://libcinder.org/), [TouchDesigner](https://www.derivative.ca/), or [OpenFrameworks](https://openframeworks.cc/) if you app falls under the one or more of the following categories:
+
+- Very graphics intensive (e.g. a lot of 3d, media, or screens)
+- Performance is an issue
+- App need access to native features, resources, or controls
 
 If your app is essentially a video game, consider [Unity](https://unity.com/)
 
