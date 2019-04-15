@@ -10,21 +10,6 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 ## Table of contents
 
-### Hardware concerns
-
-- Electronic objects/controls
-   - Slider guide
-   - Knob guide
-   - Button guide
-- Touch screens
-   - Tablet guide (e.g. iPads)
-   - Touch table guide
-   - Oversize touch screen
-- Motion sensing guide
-- Projection mapping guide
-- AR guide
-- VR guide
-
 ### Software concerns
 
 - [Inventory of projects and their stacks](https://amnh.sharepoint.com/:x:/r/sites/DigitalMedia/_layouts/15/Doc.aspx?sourcedoc=%7B4f7ed30f-e411-4755-8939-d2bc86f2ca11%7D&action=default&cid=7607b5a0-32d6-4058-a865-5f58d482d1c5)
@@ -44,6 +29,21 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 - Data storage guide
 - Monitoring & analytics guide
 - Version control
+
+### Hardware concerns
+
+- Electronic objects/controls
+   - Slider guide
+   - Knob guide
+   - Button guide
+- Touch screens
+   - Tablet guide (e.g. iPads)
+   - Touch table guide
+   - Oversize touch screen
+- Motion sensing guide
+- Projection mapping guide
+- AR guide
+- VR guide
 
 ### Design concerns
 
