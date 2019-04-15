@@ -62,10 +62,11 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 ### Design concerns
 
-- Style guide
+- Visual style guide
     - Official colors
     - Official logo
     - Official font
+- Interaction style guide
 - Accessibility concerns
     - [WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/)
     - [WebAIM](https://webaim.org/standards/wcag/checklist) - more friendly docs for WCAG 2.0 compliance
