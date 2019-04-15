@@ -74,6 +74,17 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 Links to code repositories and documentation of existing digital projects in the museum halls.
 
+#### Native app projects
+
+- [Explorer 2.0](https://github.com/amnh-digital/amnh-explorer-shared)
+   - [iOS](https://github.com/amnh-digital/amnh-explorer-ios)
+   - [Android](https://github.com/amnh-digital/amnh-explorer-android)
+
+#### Web projects
+
+- [River Ecology Super Article](https://github.com/amnh-digital/river-ecology-sa) - Contains source code for [super article](https://www.amnh.org/learn-teach/curriculum-collections/river-ecology)
+- [Ology](https://github.com/amnh-digital/ology)
+
 #### Electron projects
 
 - [Hall of Planet Earth Climate Wall Apps](https://github.com/amnh-digital/hope-climate-ia) and [Documentation](https://github.com/beefoo/climate-wall-docs) - Contains source code for web/Electron apps, setup docs, and process documentation
