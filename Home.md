@@ -14,7 +14,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 - [Inventory of existing projects and their stacks](https://amnh.sharepoint.com/:x:/r/sites/DigitalMedia/_layouts/15/Doc.aspx?sourcedoc=%7B4f7ed30f-e411-4755-8939-d2bc86f2ca11%7D&action=default&cid=7607b5a0-32d6-4058-a865-5f58d482d1c5)
 - Choosing an OS
-   - Mac
+   - OSX
        - [Configuration](https://github.com/nbartzokas/conf/blob/master/os/OSX.md) or automated [Provisioner](https://github.com/nbartzokas/mac-provisioner) to prepare machine for kiosk mode
        - [Bandaids](https://github.com/nbartzokas/bandaids)
        - [Using launchd](https://github.com/nbartzokas/conf/tree/master/launchd) for launching and keeping apps alive
