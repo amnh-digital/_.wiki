@@ -34,7 +34,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 - Local caching/mirroring
    - [Service worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
    - [Service Worker Cookbook](https://serviceworke.rs/)
-   - [The offline cookbook](The offline cookbook)
+   - [The offline cookbook](https://jakearchibald.com/2014/offline-cookbook/)
 - Content store (CMS)
 - Asset store (DAM)
 - Data store
