@@ -44,3 +44,6 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
 
 - Accessibility concerns
 
+### Project links
+
+- Hall of Planet Earth Climate Wall [Apps](https://github.com/amnh-digital/hope-climate-ia) and [Documentation](https://github.com/beefoo/climate-wall-docs) - Contains source code for web/Electron apps and process documentation
