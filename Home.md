@@ -58,6 +58,11 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
     - Official logo
     - Official font
 - Accessibility concerns
+    - [WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/)
+    - [WebAIM](https://webaim.org/standards/wcag/checklist) - more friendly docs for WCAG 2.0 compliance
+    - [ADA Standards for Accessible Design](https://www.ada.gov/2010ADAstandards_index.htm)
+    - [Smithsonian Guidelines for Accessible Exhibition Design](https://www.si.edu/Accessibility/SGAED)
+    - [Microsoft Inclusive design toolkit](https://katholmesdesign.com/inclusive-toolkit)
 
 ### Project links
 
