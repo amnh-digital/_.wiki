@@ -1,0 +1,17 @@
+## Purpose
+This page is a space for resources, best practices, and working through questions of digital accessibility and universal design. We hope to use the interactives and digital content of the Hall of Gems and Minerals as a platform to guide future projects.
+
+Edit at will!
+
+## Resources
+[WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — digital accessibility guidelines
+
+## Current projects
+1. Periodic Table interactive (HoGM) — SciViz
+2. What is a Mineral? interactive (HoGM) — Exhibitions
+3. Digital labels in HoGM — Education
+
+## Meeting notes
+_Request access to view_
+
+[September 16, 2019](https://docs.google.com/document/d/1AIeUPTFpwZlgy16SHXkmW21qORoNUwhcxAyqgdTwG8o/edit?usp=sharing) — SciViz + Exhibitions kick-off
