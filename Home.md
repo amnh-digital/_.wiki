@@ -65,7 +65,7 @@ Here is where any AMNH staff working on interactives, media, and digital platfor
     - Official logo
     - Official font
 - Interaction style guide
-- Accessibility concerns
+- Accessibility concerns (we've started a repository [here](https://github.com/amnh-digital/_/wiki/Digital-accessibility))
     - [WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/)
     - [WebAIM](https://webaim.org/standards/wcag/checklist) - more friendly docs for WCAG 2.0 compliance
     - [ADA Standards for Accessible Design](https://www.ada.gov/2010ADAstandards_index.htm)
