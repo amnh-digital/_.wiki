@@ -5,6 +5,7 @@ Edit at will!
 
 ## Resources
 [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — digital accessibility guidelines
+[NISE Net Universal Design Guidelines](https://www.nisenet.org/catalog/universal-design-guidelines-exhibits) - see pages 11-13, Computer Interactive Design Features That Promote Universal Design 
 
 ## Current projects
 1. Periodic Table interactive (HoGM) — SciViz
