@@ -16,3 +16,9 @@
 * This was also done for image-based activities by taking a strip of information from an image and putting the information on an axis.
 
 **Choice in audio delivery:** Helps with individual needs (over-ear headphones, bone-conduction headphones, or speakers)
+
+**User testing recommendations:** When testing for accessibility, go through professional or formal channels (via organizations, schools, etc.) — these audiences are often recruited for testing, and this needs sensitivity. Testers should not feel used, and should be compensated for participation and travel.
+* Share script for user testing ahead of time, and follow this during testing
+* Session usually includes a facilitator and technologist; if testing with children, also their parents
+* Don't assume familiarity with tech and accessible tech
+* Tier your testing: Start with one person, then group of people, then kids
