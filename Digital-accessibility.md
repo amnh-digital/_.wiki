@@ -13,7 +13,7 @@ Edit at will!
 2. What is a Mineral? interactive (HoGM) — Exhibitions
 3. Digital labels in HoGM — Education
 
-## Meeting notes
+## Internal meeting notes
 _Request access to view_
 
 [September 16, 2019](https://docs.google.com/document/d/1AIeUPTFpwZlgy16SHXkmW21qORoNUwhcxAyqgdTwG8o/edit?usp=sharing) — SciViz + Exhibitions kick-off
