@@ -1,7 +1,7 @@
 ## Gulf of Maine Research Institute: LabVentures multi-user touchscreen interactive
 [Video](https://www.dropbox.com/s/neqrjvmn5ouvwnd/GMRI%20-%20Exploring%20Accessible%20Interactive%20Collaborative%20Data%20Learning%20%281%29.mp4?dl=0)
 
-[Accessibility report](https://drive.google.com/file/d/1EqGzNowgOpvgFiHaYHxGR-7eYRh_-c22/view?usp=sharing) _Please request access_
+[Accessibility report](https://drive.google.com/file/d/1EqGzNowgOpvgFiHaYHxGR-7eYRh_-c22/view?usp=sharing) — _please request access_
 
 ### Notes
 **Digital touchscreen project:** Focus on visually impaired users, as the most underserved by the experience, with attention to hearing impaired users and users with motor disabilities.
