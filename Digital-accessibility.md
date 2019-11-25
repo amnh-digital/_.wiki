@@ -8,7 +8,7 @@ Edit at will!
 
 [NISE Net Universal Design Guidelines](https://www.nisenet.org/catalog/universal-design-guidelines-exhibits) — see pages 11-13, Computer Interactive Design Features That Promote Universal Design 
 
-[Making scientific figures accessible for color blindness](https://github.com/amnh-digital/_/blob/master/Summerbell%202019.pdf) — overview of spectrums to use/avoid to make figures accessible to those with color blindness
+[Making scientific figures accessible for color blindness](https://www.ascb.org/science-news/how-to-make-scientific-figures-accessible-to-readers-with-color-blindness/) — overview of spectrums to use/avoid to make figures accessible to those with color blindness
 
 ## Current projects
 1. Periodic Table interactive (HoGM) — SciViz
