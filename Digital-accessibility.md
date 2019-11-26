@@ -6,6 +6,8 @@ Edit at will!
 ## Resources
 [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — digital accessibility guidelines
 
+[WAVE Web Accessibility Tool](http://wave.webaim.org/) — tool that allows you to see potential accessibility issues on the website you direct it to
+
 [NISE Net Universal Design Guidelines](https://www.nisenet.org/catalog/universal-design-guidelines-exhibits) — see pages 11-13, Computer Interactive Design Features That Promote Universal Design 
 
 [Making scientific figures accessible for color blindness](https://www.ascb.org/science-news/how-to-make-scientific-figures-accessible-to-readers-with-color-blindness/) — overview of spectrums to use/avoid to make figures accessible to those with color blindness
