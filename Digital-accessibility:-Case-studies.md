@@ -22,3 +22,8 @@
 * Session usually includes a facilitator and technologist; if testing with children, also their parents
 * Don't assume familiarity with tech and accessible tech
 * Tier your testing: Start with one person, then group of people, then kids
+
+## Eclipse Soundscapes
+[Homepage](https://eclipsesoundscapes.org/)
+
+The project from NASA’s Heliophysics Education Consortium released audio descriptions of the 2017 eclipse in real time, recordings of the changing environmental sounds during the eclipse, and an interactive “rumble map” app that allowed users to visualize the eclipse through touch.
