@@ -5,6 +5,7 @@ Edit at will!
 
 ## Resources
 [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — digital accessibility guidelines
+WCAG 2.0 Level AA is the Museum standard for web accessibility.
 
 [WAVE Web Accessibility Tool](http://wave.webaim.org/) — tool that allows you to see potential accessibility issues on the website you direct it to
 
