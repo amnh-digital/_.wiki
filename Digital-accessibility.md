@@ -21,4 +21,5 @@ WCAG 2.0 Level AA is the Museum standard for web accessibility.
 ## Internal meeting notes
 _Request access to view_
 
+[October 1, 2019](https://docs.google.com/document/d/19jRZZHBEMw22vvprppQ1fKsi3qSwxzUhWFsdaBAO4CE/edit?usp=sharing) - HoGM Digital Accessibility kick-off
 [September 16, 2019](https://docs.google.com/document/d/1AIeUPTFpwZlgy16SHXkmW21qORoNUwhcxAyqgdTwG8o/edit?usp=sharing) — SciViz + Exhibitions kick-off
